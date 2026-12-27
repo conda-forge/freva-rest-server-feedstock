@@ -1,5 +1,5 @@
 {% set name = "freva-rest-server" %}
-{% set version = "2611.0.0" %}
+{% set version = "2612.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://github.com/freva-org/freva-nextgen/archive/refs/tags/v{{ version }}.tar.gz
-    sha256: 8c3f94aa42aeeb0fe37884888f0249cea93914b32196c5afd9d2cb9423b699f7
+    sha256: dce59c91d76ce4e80439c389cfc5a9a4b6ad22b37ea6838583c46c0da74ce44f
 
 build:
   number: 0
